@@ -43,7 +43,7 @@
             "DOM"
         ] /* Specify a set of bundled library declaration files that describe the target runtime environment. */,
         /* Modules */
-        "module": "esnext" /* Specify what module code is generated. */,
+        "module": "ESNext" /* Specify what module code is generated. */,
         // "jsxFactory": "",                                 /* Specify the JSX factory function used when targeting React JSX emit, e.g. 'React.createElement' or 'h'. */
         // "jsxFragmentFactory": "",                         /* Specify the JSX Fragment reference used for fragments when targeting React JSX emit e.g. 'React.Fragment' or 'Fragment'. */
         // "jsxImportSource": "",                            /* Specify module specifier used to import the JSX factory functions when using 'jsx: react-jsx*'. */
@@ -65,7 +65,7 @@
         // "allowUnusedLabels": true,                        /* Disable error reporting for unused labels. */
         // "allowUnreachableCode": true,                     /* Disable error reporting for unreachable code. */
         /* Completeness */
-        // "skipDefaultLibCheck": true,                      /* Skip type checking .d.ts files that are included with TypeScript. */
+        "skipDefaultLibCheck": true /* Skip type checking .d.ts files that are included with TypeScript. */,
         "skipLibCheck": true /* Skip type checking all .d.ts files. */,
         // "preserveSymlinks": true,                         /* Disable resolving symlinks to their realpath. This correlates to the same flag in node. */
         // "forceConsistentCasingInFileNames": true, /* Ensure that casing is correct in imports. */
@@ -104,6 +104,10 @@
         "useDefineForClassFields": true,
         "verbatimModuleSyntax": true /* Do not transform or elide any imports or exports not marked as type-only, ensuring they are written in the output file's format based on the 'module' setting. */
     },
-    "exclude": ["./__test/**/*.ts"],
-    "include": ["./src/**/*.ts"]
+    "exclude": [
+        "./__test/**/*.ts"
+    ],
+    "include": [
+        "./src/**/*.ts"
+    ]
 }
