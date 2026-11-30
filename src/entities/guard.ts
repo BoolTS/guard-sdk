@@ -1,15 +1,16 @@
 import type { IContext, IGuard, THttpRouteModel } from "@bool-ts/core";
 import type { IClient, TAuthState } from "../interfaces/client.interface";
 
-import {
-    Guard as BoolTsGuard,
+import { Keys } from "../constants";
+import { headersSchema } from "./@validators";
+
+const {
+    Guard: BoolTsGuard,
     Context,
     Inject,
     RequestHeaders,
     RouteModel
-} from "@bool-ts/core";
-import { Keys } from "../constants";
-import { headersSchema } from "./@validators";
+} = require("@bool-ts/core");
 
 @BoolTsGuard()
 export class Guard implements IGuard {

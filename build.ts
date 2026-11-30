@@ -25,7 +25,7 @@ import { rm } from "node:fs/promises";
         }),
         build({
             ...commonConfig,
-            target: "bun",
+            target: "node",
             format: "esm",
             naming: "[name].mjs"
         })
