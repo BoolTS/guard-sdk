@@ -1,5 +1,5 @@
-export declare const headersSchema: import("zod/v4").ZodObject<{
-    authorization: import("zod/v4").ZodPipe<import("zod/v4").ZodString, import("zod/v4").ZodTransform<Readonly<{
+export declare const headersSchema: import("zod").ZodObject<{
+    authorization: import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<Readonly<{
         schema: string;
         token: string;
     }>, string>>;

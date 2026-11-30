@@ -30,7 +30,7 @@ export const defineResources = <
     return Object.freeze({
         resources: resourceFreezed,
         getResource: <
-            K extends D extends never ? never : D[number]["alias"],
+            K extends (D extends never ? never : D[number]["alias"]),
             R extends Extract<D[number], { alias: K }>
         >(
             alias: K
@@ -104,7 +104,7 @@ export const defineResources = <
             return Object.freeze({
                 roles: rolesFreezed,
                 getRole: <
-                    K extends L extends never ? never : L[number]["alias"],
+                    K extends (L extends never ? never : L[number]["alias"]),
                     R extends Extract<L[number], { alias: K }>
                 >(
                     alias: K

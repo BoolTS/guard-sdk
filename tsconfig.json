@@ -104,10 +104,6 @@
         "useDefineForClassFields": true,
         "verbatimModuleSyntax": true /* Do not transform or elide any imports or exports not marked as type-only, ensuring they are written in the output file's format based on the 'module' setting. */
     },
-    "exclude": [
-        "./__test/**/*.ts"
-    ],
-    "include": [
-        "./src/**/*.ts"
-    ]
+    "exclude": ["./__test/**/*.ts", "build.ts"],
+    "include": ["./src/**/*.ts"]
 }

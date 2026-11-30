@@ -7,7 +7,7 @@ import type {
 } from "../interfaces/client.interface";
 
 import { SignJWT } from "jose";
-import { email } from "zod/v4";
+import { email } from "zod";
 import { Enums } from "../constants";
 
 export class Client implements IClient {

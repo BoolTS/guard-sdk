@@ -1,4 +1,4 @@
-import { jwt, NEVER, object, string } from "zod/v4";
+import { jwt, NEVER, object, string } from "zod";
 
 export const headersSchema = object({
     authorization: string()
