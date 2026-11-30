@@ -12,7 +12,7 @@ import { rm } from "node:fs/promises";
         outdir: "./dist",
         publicPath: "./src/",
         sourcemap: "external",
-        packages: "external",
+        packages: "bundle",
         minify: true
     };
 

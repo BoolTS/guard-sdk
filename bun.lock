@@ -10,7 +10,7 @@
         "zod": "^4.6.7",
       },
       "devDependencies": {
-        "@bool-ts/core": "^2.3.10",
+        "@bool-ts/core": "^2.3.11",
         "@types/bun": "^1.4.5",
         "prettier": "^3.10.1",
         "typescript": "^7.0.2",
@@ -18,7 +18,7 @@
     },
   },
   "packages": {
-    "@bool-ts/core": ["@bool-ts/core@2.3.10", "", { "dependencies": { "@bool-ts/date-time": "^1.0.0", "qs": "^6.17.1", "reflect-metadata": "^0.2.2", "zod": "^4.6.7" } }, "sha512-L34mOOiml8JkWHcAjtRaEit/YbJcClbFdMsS5L2aZC92pxbNUMuHg9hHXOTllNbrfGvj7cWHaWaqdrxtZwoYKQ=="],
+    "@bool-ts/core": ["@bool-ts/core@2.3.11", "", { "dependencies": { "@bool-ts/date-time": "^1.0.0", "qs": "^6.17.1", "reflect-metadata": "^0.2.2", "zod": "^4.6.7" } }, "sha512-HaJ6b/jxoerMF+66UbDGSUTr8+NLInKy2mURop+syu/pr/E18NFradusd71PlNLmeccPCoXm4zJ5odLTXxovrw=="],
 
     "@bool-ts/date-time": ["@bool-ts/date-time@1.0.0", "", { "dependencies": { "bun-types": "^1.1.27", "typescript": "^5.6.2", "undici-types": "^5.26.5" } }, "sha512-64VXExDFnF+g/cWB33xrzpcNWAy31fik//2JZa1Tp7NRMhwFj3aEhMDzFbrh0dCRsh+AqILwcJUburhw28peRA=="],
 
