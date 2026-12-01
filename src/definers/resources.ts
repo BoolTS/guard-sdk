@@ -34,18 +34,12 @@ export const defineResources = <
             R extends Extract<D[number], { alias: K }>
         >(
             alias: K
-        ): R => {
+        ): R | undefined => {
             const index = resourceFreezed.findIndex(
                 ({ alias: resourceAlias }) => alias === resourceAlias
             );
 
-            if (index === -1) {
-                throw new Error(
-                    "Resource not found, intialize resources error."
-                );
-            }
-
-            return resourceFreezed[index] as R;
+            return index === -1 ? undefined : (resourceFreezed[index] as R);
         },
         definePolicies: <const K extends readonly TPolicyDefinition<T>[]>(
             policies: TEnforceUnique<K, "alias">
@@ -108,18 +102,14 @@ export const defineResources = <
                     R extends Extract<L[number], { alias: K }>
                 >(
                     alias: K
-                ): R => {
+                ): R | undefined => {
                     const index = rolesFreezed.findIndex(
                         ({ alias: roleAlias }) => alias === roleAlias
                     );
 
-                    if (index === -1) {
-                        throw new Error(
-                            "Role not found, intialize roles error."
-                        );
-                    }
-
-                    return rolesFreezed[index] as R;
+                    return index === -1
+                        ? undefined
+                        : (rolesFreezed[index] as R);
                 }
             });
         }

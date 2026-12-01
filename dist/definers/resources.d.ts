@@ -4,7 +4,7 @@ export declare const defineResources: <const T extends readonly TResourceDefinit
     resources: TDeepReadonly<T & TEnforceUnique<T, "alias">>;
     getResource: <K extends (D extends never ? never : D[number]["alias"]), R extends Extract<D[number], {
         alias: K;
-    }>>(alias: K) => R;
+    }>>(alias: K) => R | undefined;
     definePolicies: <const K extends readonly TPolicyDefinition<T>[]>(policies: TEnforceUnique<K, "alias">) => Readonly<{
         policies: TDeepReadonly<TEnforceUnique<K, "alias">>;
     }>;
@@ -16,6 +16,6 @@ export declare const defineResources: <const T extends readonly TResourceDefinit
         }; }, "alias">>;
         getRole: <K extends (L extends never ? never : L[number]["alias"]), R_1 extends Extract<L[number], {
             alias: K;
-        }>>(alias: K) => R_1;
+        }>>(alias: K) => R_1 | undefined;
     }>;
 }>;
